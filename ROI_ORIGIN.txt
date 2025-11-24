@@ -1,0 +1,13 @@
+# Auto generated subset file from DICe GUI
+begin region_of_interest
+  begin boundary
+    begin polygon
+      begin vertices
+        269 526
+        796 526
+        796 17
+        269 17
+      end vertices
+    end polygon
+  end boundary
+end region_of_interest
